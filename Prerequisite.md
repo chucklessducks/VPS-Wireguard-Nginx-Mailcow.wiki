@@ -25,3 +25,5 @@
 
 # Overview of the setup
 
+## [Next Step - VPS Setup --->](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/VPS-Setup)
+
