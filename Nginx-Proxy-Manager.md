@@ -263,6 +263,9 @@ sudo ufw enable
 * With any luck, it will not fail, and provide your domain with a verified SSL certificate.
 * You should now be able to add proxy hosts on your local network and reach them through your subdomains on your domain name. 
 * For a better understanding of how this all works here is a good video about subdomains and NPM. [Video](https://youtu.be/P3imFC7GSr0?t=267)
+<br />
+
+## [Next Step - Mailcow Setup --->](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/MailCow-Setup)
 
 
 
