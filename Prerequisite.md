@@ -14,7 +14,8 @@
 | System Type | x86_64   |
 
 * Nginx Proxy Manager and Wireguard do not require many resources to run.
-* Below this section I will go over an example of my setup. 
+* I have mine running on a Proxmox Server running an Ubuntu Server VM with the minimum specs. 
+ 
 
 
 ## 2. Domain Name
