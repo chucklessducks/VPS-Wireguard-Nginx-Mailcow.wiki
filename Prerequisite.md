@@ -19,7 +19,7 @@
 
 ## 2. Domain Name
 * For this entire process to work you need a Domain name that you own and that you can add DNS entries to.
-* For my case I use Cloudflare but any will do. Your VPS provide might even offer DNS services. 
+* For my case I purchased my domain through Epic for around $7 a year and I use Cloudflare for DNS entries (It's free). But, any domain will do just find one that works for you. Your VPS provide might even offer DNS services. 
 <br />
 
 
