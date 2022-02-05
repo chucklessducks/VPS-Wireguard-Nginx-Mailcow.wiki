@@ -24,3 +24,11 @@
 
 * Once you have all of the settings selected check your total at the bottom. This combination should be the cheapest solution at around $5 a month.
 * Once you are happy with the price select "Deploy Now"
+* Your server will take a few minutes to finish installing. You should get an email when it is ready to use. 
+<br />
+
+## 3. Connecting to your VPS. 
+* Vultr makes it easy to get into your VPS. In the server overview, the SSH username and password are provided for you. 
+* I use Putty to get into my server but you can use any SSH program to get into your server. 
+
+![](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/blob/main/images/VPS_3.PNG)
