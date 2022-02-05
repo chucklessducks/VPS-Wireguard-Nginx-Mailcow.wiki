@@ -181,3 +181,6 @@ sudo systemctl enable wg-quick@wg0
 <br /> 
 
 * If the ping and the external IP are correct you are finished. You now have a link between the two servers. 
+<br />
+
+[Next Step - Nginx Proxy Manager ---->](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/Nginx-Proxy-Manager)
