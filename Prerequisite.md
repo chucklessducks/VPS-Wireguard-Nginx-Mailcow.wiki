@@ -6,8 +6,7 @@
 * This can be a server, an old laptop, or anything with a network connection. 
 * Below I have listed Mailcow's minimum specifications to run their application.   
 <br />
-| Tables        | Are           | Cool  |
-| ------------- |:-------------:| -----:|
-| col 3 is      | right-aligned | $1600 |
-| col 2 is      | centered      |   $12 |
-| zebra stripes | are neat      |    $1 |
+Markdown | Less | Pretty
+--- | --- | ---
+*Still* | `renders` | **nicely**
+1 | 2 | 3
