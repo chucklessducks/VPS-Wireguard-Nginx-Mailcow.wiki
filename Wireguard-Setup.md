@@ -157,13 +157,6 @@ dig +short myip.opendns.com @resolver1.opendns.com
 * To do this run the following on both the VPS and Local. 
 <br />
 
-* On the VPS open /etc/sysctl.conf `sudo nano /etc/sysctl.conf`
-* Find the following command and remove the `#`. 
-``` 
-#VPS 
-net.ipv4.ip_forward=1
-```
-* Save and close that file. `CTRL X and Y`
 
 * Now on both servers enable the service.
 
