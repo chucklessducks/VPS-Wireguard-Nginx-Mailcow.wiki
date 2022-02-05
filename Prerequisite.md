@@ -24,6 +24,11 @@
 
 
 # Overview of the setup
+* Here is a high-level overview of what we are making. We will be using a VSP and a Wireguard tunnel to obtain a static IP address and let external users connect to the internal services that we expose using Nginx Proxy Manager. 
+<br />
+
+
+![](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/blob/main/images/wirguard2.png)
 
 ## [Next Step - VPS Setup --->](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/VPS-Setup)
 
