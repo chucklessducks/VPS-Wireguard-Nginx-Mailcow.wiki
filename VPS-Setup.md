@@ -32,3 +32,6 @@
 * I use Putty to get into my server but you can use any SSH program to get into your server. 
 
 ![](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/blob/main/images/VPS_3.PNG)
+<br />
+
+## [Next Step - Wireguard Setup --->](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/Wireguard-Setup)
