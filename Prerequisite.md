@@ -29,6 +29,9 @@
 
 
 ![](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/blob/main/images/wirguard2.png)
+<br />
+
+## If you have all of the Prerequisites ironed out and are ready to give it a try click the next step button below. 
 
 ## [Next Step - VPS Setup --->](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/VPS-Setup)
 
