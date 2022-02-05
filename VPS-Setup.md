@@ -9,6 +9,18 @@
 
 2. VPS Setup
 * Make an account with Vultr. 
-* Once your account is set up go to the products page and click the plus icon in the corner. 
+* Once your account is set up go to the products page and click the plus icon in the corner and click "Deploy New Server". 
 
-![](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/blob/main/images/account%20set.PNG)
+![](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/blob/main/images/VPS_1.PNG)
+
+* Pick the following settings. 
+
+| Section | Pick |
+| ------------ | ------------ |
+| Choose Server | Cloud Compute |
+| Server Location | Pick the closet to you|
+| Server Type | Ubuntu 20.04 x64 |
+| Server Size | $5 25GB SSD |
+
+* Once you have all of the settings selected check your total at the bottom. This combination should be the cheapest solution at around $5 a month.
+* Once you are happy with the price select "Deploy Now"
