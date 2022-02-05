@@ -1,5 +1,4 @@
-# VPS Overview and Setup
-<br />
+
 
 ## 1. Choosing a VPS
 * The first item we will need to get setups is a Virtual Private Server or VPS for short.
