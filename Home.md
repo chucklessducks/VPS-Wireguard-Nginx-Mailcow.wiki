@@ -1,6 +1,6 @@
 **# Index**
 
-VPS Setup
-Wireguard Setup
-Nginx Proxy Manager Setup
-Mailcow Setup
+1. [Prerequisite](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/Prerequisite)
+2. [title](https://www.example.com)
+3. [title](https://www.example.com)
+4. [title](https://www.example.com)
