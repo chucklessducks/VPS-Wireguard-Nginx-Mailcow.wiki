@@ -15,7 +15,7 @@
 
 * Nginx Proxy Manager and Wireguard do not require many resources to run.
 * I have mine running on a Proxmox Server running an Ubuntu Server VM with the minimum specs. 
- 
+ <br />
 
 
 ## 2. Domain Name
