@@ -96,7 +96,7 @@ services:
       - ./data/mysql:/var/lib/mysql
 
 ```
-* This mess of text will set up the nginx composer file. In here there is a bunch of settings. You can either change them or leave them as default. I would not change them if you don't know what you are doing. The default works great. 
+* This mess of text will set up the nginx composer file. In here there is a bunch of settings. You can either change them or leave them as default. At least you should change the passwords to the database. But hey if you want to take a risk leave them as default. 
 * When you are done save and exit the file. `CTRL X then Y`
 
 *Once you are ready run the docker-compose file. 
