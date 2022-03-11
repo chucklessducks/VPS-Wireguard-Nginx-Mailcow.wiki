@@ -153,6 +153,11 @@ Make the following changes.
 HTTP_PORT=280
 HTTPS_PORT=2443
 ```
+• We will then need to disable Lets Encrypt. 
+```
+SKIP_LETS_ENCRYPT=y
+```
+
 Once those changes have been made we can build the docker container. To do this run `sudo docker-compose up -d`
 
 This should pull down the containers and get them set up. Look for all greens at the end of the installation. If anything comes back as failed you will need to check the config file for errors and try again. 
@@ -170,6 +175,10 @@ Back in Mailcow, we will need to set up a mailbox. Go to `Configuration > Mail S
 Now go to `Mailboxes > Add mailbox`. Add a mailbox with whatever name you want and click save. 
 
 Now we will need to grab the DKIM Key for our new mailbox and add it to our domain records. Go to ` Configuration > ARC/DKIM Keys `. You should see a DKIM key, copy the entire key. Going back to Cloudfare paste the key into the blank DKIM record and save. 
+
+### SSL 
+
+Depending on your use case it might be useful to add your SSL Certs to Mailcow. I know if you try to use IMAP later on it will complain about the certs not matching. You can download your certs from NPM in the SSL section. The certs get put in `opt/mailcow-dockerized/data/assets/ssl/` for both `cert.pem` and `key.pem`. Just paste in the certs from NPM and restart the server. You can read more about SSL [Here](https://mailcow.github.io/mailcow-dockerized-docs/post_installation/firststeps-ssl/#how-to-use-your-own-certificate).
 
 ### Done
 
