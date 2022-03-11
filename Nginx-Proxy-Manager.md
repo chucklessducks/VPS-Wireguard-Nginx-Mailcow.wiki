@@ -32,7 +32,7 @@ sudo docker-compose -v
 
 cd /opt
 
-mkdir nginx
+sudo mkdir nginx
 
 ```
 
