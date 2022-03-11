@@ -83,7 +83,7 @@ This should pull down the containers and get them set up. Look for all greens at
 
 If everything is good give the install a few mins to finish its start-up and then head to the local IP address of the Mailcow install. `http://<mailcowIP>:<mailcowPORT>`. You should be greeted with the Mailcow login. 
 
-Log in with `admin` and `moohoo`.
+Log in with `admin` and `moohoo`. You should change this!
 
 ### Port Setup
 
