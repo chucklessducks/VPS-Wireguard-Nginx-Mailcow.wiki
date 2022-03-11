@@ -38,7 +38,8 @@ _dmarc              IN TXT     "v=DMARC1; p=reject; rua=mailto:mailauth-reports@
 
 ## 2. Mailcow Install
 
-### Docker Install
+### Docker Install 
+*Skip this if you have already installed Nginx Proxy Manager
 
 ```
 # Docker
@@ -47,7 +48,8 @@ systemctl enable docker.service
 systemctl start docker.service
 ```
 
-### Docker Compose Install
+### Docker Compose Install 
+*Skip this if you have already installed Nginx Proxy Manager
 ```
 # Docker compose
 curl -L https://github.com/docker/compose/releases/download/$(curl -Ls https://www.servercow.de/docker-compose/latest.php)/docker-compose-$(uname -s)-$(uname -m) > /usr/local/bin/docker-compose
@@ -60,7 +62,7 @@ You can verify that these both are installed by running `docker -v` and `docker-
 
 ```
 cd /opt
-git clone https://github.com/mailcow/mailcow-dockerized
+sudo git clone https://github.com/mailcow/mailcow-dockerized
 cd mailcow-dockerized
 ./generate_config.sh
 # The process will ask you for your FQDN to automatically configure NGINX.
