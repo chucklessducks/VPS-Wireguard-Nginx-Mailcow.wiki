@@ -64,7 +64,7 @@ You can verify that these both are installed by running `docker -v` and `docker-
 cd /opt
 sudo git clone https://github.com/mailcow/mailcow-dockerized
 cd mailcow-dockerized
-./generate_config.sh
+sudo ./generate_config.sh
 # The process will ask you for your FQDN to automatically configure NGINX.
 # Mine is mail.example.com, but yours might be whatever you want
 ```
