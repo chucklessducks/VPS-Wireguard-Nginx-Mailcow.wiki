@@ -129,7 +129,6 @@ sudo ufw allow 4190 #Manage Sieve
 sudo ufw enable
 ```
 
-With all of this done you should be able to use a port checker to verify that all of the required ports are open. Mailcow should be listening on all mail ports if you did it correctly. You might need to restart both servers to get it to work. 
 
 
 ### Mailcow setup
