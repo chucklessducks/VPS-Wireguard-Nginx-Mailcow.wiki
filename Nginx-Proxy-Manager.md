@@ -5,7 +5,7 @@
 
 ```
 # Docker
-curl -sSL https://get.docker.com/ | CHANNEL=stable sh
+sudo curl -sSL https://get.docker.com/ | CHANNEL=stable sh
 systemctl enable docker.service
 systemctl start docker.service
 
