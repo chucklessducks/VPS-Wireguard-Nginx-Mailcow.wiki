@@ -79,3 +79,9 @@ HTTPS_PORT=2443
 ```
 Once those changes have been made we can build the docker container. To do this run `sudo docker-compose up -d`
 
+This should pull down the containers and get them set up. Look for all greens at the end of the installation. If anything comes back as failed you will need to check the config file for errors and try again. 
+
+If everything is good give the install a few mins to finish its start up and then head to the local ip address of the Mailcow install. `https://<mailcowIP>:<mailcowPORT>`. You should be greted with the Mailcow login. 
+
+Log in with `admin` and `moohoo`
+
