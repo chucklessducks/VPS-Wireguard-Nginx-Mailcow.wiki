@@ -40,7 +40,7 @@ sudo mkdir nginx
 
 ```
 
-cd /nginx
+cd nginx/
 
 ```
 
