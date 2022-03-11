@@ -39,26 +39,8 @@ _dmarc              IN TXT     "v=DMARC1; p=reject; rua=mailto:mailauth-reports@
 ## 2. Mailcow Install
 
 ### Docker Install 
-*Skip this if you have already installed Nginx Proxy Manager
 
-```
-# Local
-# Docker
-curl -sSL https://get.docker.com/ | CHANNEL=stable sh
-systemctl enable docker.service
-systemctl start docker.service
-```
-
-### Docker Compose Install 
-*Skip this if you have already installed Nginx Proxy Manager
-```
-# Local
-# Docker compose
-curl -L https://github.com/docker/compose/releases/download/$(curl -Ls https://www.servercow.de/docker-compose/latest.php)/docker-compose-$(uname -s)-$(uname -m) > /usr/local/bin/docker-compose
-chmod +x /usr/local/bin/docker-compose
-```
-
-You can verify that these both are installed by running `docker -v` and `docker-compose --version`
+Docker and Docker Composer are required for Mailcow. If you are following along we have already installed them both. Go back to the NPM install to learn how to get that going. 
 
 
 ### Port Setup
