@@ -171,8 +171,8 @@ sudo iptables -A FORWARD -i enp1s0 -o wg0 -p tcp --syn --dport 80 -m conntrack -
 sudo iptables -A FORWARD -i enp1s0 -o wg0 -p tcp --syn --dport 443 -m conntrack --ctstate NEW -j ACCEPT
 
 # Allow traffic between wg0 and enp1s0
-sudo iptables -A FORWARD -i wg0 -o enp1s0 -m conntrack --cstate ESTABLISHED,RELATED -j ACCEPT
-sudo iptables -A FORWARD -i wg0 -o enp1s0 -m conntrack --cstate ESTABLISHED,RELATED -j ACCEPT
+sudo iptables -A FORWARD -i wg0 -o enp1s0 -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
+sudo iptables -A FORWARD -i wg0 -o enp1s0 -m conntrack --ctstate ESTABLISHED,RELATED -j ACCEPT
 
 # Forward traffic from enp1s0 to wg0 on specified ports
 sudo iptables -t nat -A PREROUTING -i enp1s0 -p tcp --dport 80 -j DNAT --to-destination 10.7.0.2
