@@ -105,7 +105,7 @@ services:
 sudo docker-compose up -d
 
 ```
-* If you get a traceback error, make sure docker is running. Go back to the docker install step. 
+* If you get a traceback error, make sure docker is running. `sudo systemctl status docker.service`. 
 * This should pull down the docker containers and install the NPM. 
 * This might take a while to install. 
 * Pay attention at the end of the install you should have no errors and all green dones. If you get an error go back to the composer file and make sure you did it correctly. 
