@@ -42,6 +42,7 @@ _dmarc              IN TXT     "v=DMARC1; p=reject; rua=mailto:mailauth-reports@
 *Skip this if you have already installed Nginx Proxy Manager
 
 ```
+# Local
 # Docker
 curl -sSL https://get.docker.com/ | CHANNEL=stable sh
 systemctl enable docker.service
@@ -51,6 +52,7 @@ systemctl start docker.service
 ### Docker Compose Install 
 *Skip this if you have already installed Nginx Proxy Manager
 ```
+# Local
 # Docker compose
 curl -L https://github.com/docker/compose/releases/download/$(curl -Ls https://www.servercow.de/docker-compose/latest.php)/docker-compose-$(uname -s)-$(uname -m) > /usr/local/bin/docker-compose
 chmod +x /usr/local/bin/docker-compose
@@ -66,6 +68,7 @@ For Mailcow to work properly we will need to forward the port through our VPS to
 Below is the entire IP table for the required ports for Mailcow. It is important that the information in the IP table matches your IPs and your ports. Any mess up will result in something not working. 
 
 ```
+# VPS
 sudo iptables -A FORWARD -i enp1s0 -o wg0 -p tcp --syn --dport 25 -m conntrack --ctstate NEW -j ACCEPT
 sudo iptables -A FORWARD -i enp1s0 -o wg0 -p tcp --syn --dport 143 -m conntrack --ctstate NEW -j ACCEPT
 sudo iptables -A FORWARD -i enp1s0 -o wg0 -p tcp --syn --dport 993 -m conntrack --ctstate NEW -j ACCEPT
@@ -110,6 +113,7 @@ To save the new IP Table use `sudo iptables-save > /etc/iptables/rules.v4`.
 Now we need to open the ports on the physical server. 
 
 ```
+# VPS
 sudo ufw allow 22 #SSH
 sudo ufw allow 80 #HTTP
 sudo ufw allow 443 #HTTPS
@@ -131,6 +135,7 @@ With all of this done you should be able to use a port checker to verify that al
 ### Mailcow setup
 
 ```
+# Local
 cd /opt
 sudo git clone https://github.com/mailcow/mailcow-dockerized
 cd mailcow-dockerized
