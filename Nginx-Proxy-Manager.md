@@ -226,6 +226,12 @@ sudo ufw enable
 
 * Before getting an SSL Cert we will need to put our VPS's IP address into an A record in our domain provider DNS Entries. 
 
+``` 
+Type     Name              Content
+A        Root Domain       VPS Static IP
+
+```
+
 * Going back to our NPM instance click on `SSL Certificates`
 
 * Click on `add SSL Certificate`
