@@ -166,6 +166,6 @@ Depending on your use case it might be useful to add your SSL Certs to Mailcow. 
 
 At this point, if everything has been done correctly you should be able to send a received mail. You can use mail checkers to verify that all the security and spam filters are working. I used this [Mail Tester](https://www.mail-tester.com/)
 
-From here you are on your own. I hope this helped you it definitely was a struggle to figure this all out. Happy Selfhosting! 
+From here you are on your own. I hope this helped you it definitely was a struggle to figure this all out. Happy Self-hosting! 
 
 [Buy me a Coffee](https://www.buymeacoffee.com/chucklessducks) 
