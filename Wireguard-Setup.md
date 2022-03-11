@@ -163,7 +163,7 @@ dig +short myip.opendns.com @resolver1.opendns.com
 ``` 
 #VPS and #Local
 
-sudo systenctl start wg-quick@wg0
+sudo systemctl start wg-quick@wg0
 sudo systemctl enable wg-quick@wg0
 
 ```
