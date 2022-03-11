@@ -58,34 +58,6 @@ chmod +x /usr/local/bin/docker-compose
 
 You can verify that these both are installed by running `docker -v` and `docker-compose --version`
 
-### Mailcow setup
-
-```
-cd /opt
-sudo git clone https://github.com/mailcow/mailcow-dockerized
-cd mailcow-dockerized
-sudo ./generate_config.sh
-# The process will ask you for your FQDN to automatically configure NGINX.
-# Mine is mail.example.com, but yours might be whatever you want
-```
-This will generate a Mailcow directory and a mailcow.conf file that we will need to make edits to.
-Change directories into the mailcow-dockerized `cd mailcow-dockerized/`. We will need to make edits to the mailcow.conf file. `sudo nano mailcow.conf`.
-
-In this file we will need to make some changes to the config. 
-Make the following changes. 
-
-• First change the HTTP ports. These ports will interfere with the Nginx port if we don't change them. You can set them to whatever but they cannot interfere with any other ports. I set mine to the following. 
-```
-HTTP_PORT=280
-HTTPS_PORT=2443
-```
-Once those changes have been made we can build the docker container. To do this run `sudo docker-compose up -d`
-
-This should pull down the containers and get them set up. Look for all greens at the end of the installation. If anything comes back as failed you will need to check the config file for errors and try again. 
-
-If everything is good give the install a few mins to finish its start-up and then head to the local IP address of the Mailcow install. `http://<mailcowIP>:<mailcowPORT>`. You should be greeted with the Mailcow login. 
-
-Log in with `admin` and `moohoo`. You should change this!
 
 ### Port Setup
 
@@ -154,6 +126,37 @@ sudo ufw enable
 ```
 
 With all of this done you should be able to use a port checker to verify that all of the required ports are open. Mailcow should be listening on all mail ports if you did it correctly. You might need to restart both servers to get it to work. 
+
+
+### Mailcow setup
+
+```
+cd /opt
+sudo git clone https://github.com/mailcow/mailcow-dockerized
+cd mailcow-dockerized
+sudo ./generate_config.sh
+# The process will ask you for your FQDN to automatically configure NGINX.
+# Mine is mail.example.com, but yours might be whatever you want
+```
+This will generate a Mailcow directory and a mailcow.conf file that we will need to make edits to.
+Change directories into the mailcow-dockerized `cd mailcow-dockerized/`. We will need to make edits to the mailcow.conf file. `sudo nano mailcow.conf`.
+
+In this file we will need to make some changes to the config. 
+Make the following changes. 
+
+• First change the HTTP ports. These ports will interfere with the Nginx port if we don't change them. You can set them to whatever but they cannot interfere with any other ports. I set mine to the following. 
+```
+HTTP_PORT=280
+HTTPS_PORT=2443
+```
+Once those changes have been made we can build the docker container. To do this run `sudo docker-compose up -d`
+
+This should pull down the containers and get them set up. Look for all greens at the end of the installation. If anything comes back as failed you will need to check the config file for errors and try again. 
+
+If everything is good give the install a few mins to finish its start-up and then head to the local IP address of the Mailcow install. `http://<mailcowIP>:<mailcowPORT>`. You should be greeted with the Mailcow login. 
+
+Log in with `admin` and `moohoo`. You should change this!
+
 
 ### Last things
 
