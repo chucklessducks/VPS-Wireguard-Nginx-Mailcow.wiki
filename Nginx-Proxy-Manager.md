@@ -6,8 +6,8 @@
 ```
 # Docker
 sudo curl -sSL https://get.docker.com/ | CHANNEL=stable sh
-systemctl enable docker.service
-systemctl start docker.service
+sudo systemctl enable docker.service
+sudo systemctl start docker.service
 
 # Docker compose
 sudo curl -L "https://github.com/docker/compose/releases/download/1.29.2/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
