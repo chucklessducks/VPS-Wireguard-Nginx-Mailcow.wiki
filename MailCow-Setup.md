@@ -36,7 +36,12 @@ For the DKIM leave p=... blank for the moment we will come back to this once we 
 _dmarc              IN TXT     "v=DMARC1; p=reject; rua=mailto:mailauth-reports@example.org"
 ```
 
-## 2. Mailcow Install
+## 2. Reverse DNS Setup
+
+Back at the VPS we will need to set up our Reverse DNS. Back in Vultr click on your server and go to `settings`. In settings click `IPv4`. You should see `Reverse DNS`. You will need to put in your domain name so that the mail server can be verified `mail.example.com`. Without this, you might end up in spam because they cannot verify that you own the IP. 
+
+
+## 3. Mailcow Install
 
 ### Docker Install 
 
