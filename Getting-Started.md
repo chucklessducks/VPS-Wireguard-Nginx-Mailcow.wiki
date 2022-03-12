@@ -10,4 +10,4 @@ In this guide, I will try to explain everything that I did to set up my mail ser
 2. [VPS Setup](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/VPS-Setup)
 3. [WireGuard Setup](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/Wireguard-Setup)
 4. [Nginx Proxy Manager](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/Nginx-Proxy-Manager)
-5. [MailCow Setup](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/Nginx-Proxy-Manager)
+5. [MailCow Setup](https://github.com/chucklessducks/VPS-Wireguard-Nginx-Mailcow/wiki/MailCow-Setup)
