@@ -97,25 +97,6 @@ sudo iptables -t nat -A POSTROUTING -o wg0 -p tcp --dport 4190 -d 10.7.0.2 -j SN
 ```
 To save the new IP Table use `sudo iptables-save > /etc/iptables/rules.v4`.
 
-Now we need to open the ports on the physical server. 
-
-```
-# VPS
-sudo ufw allow 22 #SSH
-sudo ufw allow 80 #HTTP
-sudo ufw allow 443 #HTTPS
-sudo ufw allow 25 #IMAP 
-sudo ufw allow 143 #IMAP 
-sudo ufw allow 993 #IMAPS
-sudo ufw allow 110 #POP3 
-sudo ufw allow 995 #POP3S
-sudo ufw allow 587 #SMTP
-sudo ufw allow 465 #SMTPS
-sudo ufw allow 4190 #Manage Sieve
-
-sudo ufw enable
-```
-
 
 
 ### Mailcow setup
