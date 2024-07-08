@@ -204,16 +204,6 @@ sudo apt install iptables-persistent
 
 * A box will pop up and just hit yes for both. 
 
-* Now we need to open the physical ports on the VPS. 
-
-```
-sudo ufw allow 80
-sudo ufw allow 443
-
-sudo ufw enable
-
-```
-<br />
 
 * Now with that, the VPS should be routing traffic through to your NPM. To test this take you VPS IP address and put it into a browser `http://<VPS_IP>:80`. If you did it correctly you should see the Nginx welcome screen.
 
